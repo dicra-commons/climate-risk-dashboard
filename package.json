@@ -1,0 +1,46 @@
+{
+  "name": "climate-dashboard",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run build:prod",
+    "build:prod": "tsc -b && vite build --mode production && node scripts/check-build.mjs prod",
+    "build:preprod": "tsc -b && vite build --mode preprod --base=/ --outDir dist-preprod && node scripts/check-build.mjs preprod",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mapbox/vector-tile": "^3.0.0",
+    "@tailwindcss/vite": "^4.1.17",
+    "@turf/turf": "^7.2.0",
+    "axios": "^1.20.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^0.553.0",
+    "maplibre-gl": "^6.9.0",
+    "pbf": "^5.1.0",
+    "pmtiles": "^4.3.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.18.3",
+    "recharts": "^3.4.1",
+    "tailwindcss": "^4.1.17"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@maplibre/maplibre-gl-style-spec": "^26.4.2",
+    "@types/node": "^24.10.0",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react": "^5.1.0",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.46.3",
+    "vite": "^7.3.6"
+  }
+}

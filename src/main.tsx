@@ -1,0 +1,16 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import App from './App.tsx'
+import { HighContrastProvider } from './hooks/use-high-contrast'
+import { ThemeProvider } from './hooks/use-theme'
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <ThemeProvider>
+      <HighContrastProvider>
+        <App />
+      </HighContrastProvider>
+    </ThemeProvider>
+  </StrictMode>,
+)

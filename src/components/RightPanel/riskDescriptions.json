@@ -1,0 +1,56 @@
+{
+  "drought": {
+    "low": "This level denotes no or low risk of water shortage impacts, with conditions remaining near or just below normal.",
+    "medium": "This level denotes a mild and developing drought. Conditions indicate that water deficits are present, resulting in initial stress on natural systems and water resources.",
+    "high": "This level signifies an acute and severe drought, characterized by critical water deficits and a high risk of major consequences.",
+    "extreme": "This level indicates an exceptional and devastating drought, representing an extreme and catastrophic risk due to historic water failure."
+  },
+  "earthquake": {
+    "low": "This level denotes no or low risk of damage, often involving only light shaking and minimal ground movement.",
+    "medium": "This level denotes a minor earthquake event. Conditions indicate slight structural damage is possible, posing a moderate risk to non-reinforced buildings.",
+    "high": "This level signifies a strong and destructive earthquake. It is characterized by severe ground shaking and critical structural deficits, posing a high risk of widespread collapse.",
+    "extreme": "This level indicates a major or great earthquake. It represents an extreme and catastrophic risk due to widespread destruction and potential for associated hazards like tsunamis."
+  },
+  "fire": {
+    "low": "This level denotes no or low risk of significant fire spread, with conditions allowing for easy containment.",
+    "medium": "This level denotes a developing fire risk. Conditions indicate that fires can start easily and spread at a moderate rate, posing a moderate risk to isolated areas.",
+    "high": "This level signifies an acute and dangerous fire risk. It is characterized by dry conditions allowing for rapid, intense fire growth, posing a high risk of major damage and life loss.",
+    "extreme": "This level indicates an exceptional and devastating fire risk. It represents an extreme and catastrophic risk due to uncontrollable, fast-moving fires that threaten entire regions."
+  },
+  "flood": {
+    "low": "This level denotes no or low risk of flooding, with river levels remaining within their banks or causing minor bank overflows.",
+    "medium": "This level denotes a minor flood risk. Conditions indicate rivers are near bank-full and can cause initial stress from water entering low-lying lands and minor roads.",
+    "high": "This level signifies a major flood risk. It is characterized by extensive inundation of floodplains, critical flows, and a high risk of widespread property damage and displacement.",
+    "extreme": "This level indicates an exceptional flood. It represents an extreme and catastrophic risk due to historic water volumes causing unprecedented widespread, deep, and rapid flooding."
+  },
+  "cyclone": {
+    "low": "This level denotes no or low risk of destructive impacts, often involving only tropical depression strength with minimal wind and rain effects.",
+    "medium": "This level denotes a developing tropical storm. Conditions indicate damaging winds and heavy rain are present, posing a moderate risk of limited coastal or infrastructure damage.",
+    "high": "This level signifies a severe tropical cyclone/hurricane. It is characterized by destructive winds, storm surges, and a high risk of major devastation to coastal and inland communities.",
+    "extreme": "This level indicates a catastrophic tropical cyclone/hurricane. It represents an extreme and catastrophic risk due to winds and surges of the highest intensity, leading to widespread system failure."
+  },
+  "extreme_precipitation": {
+    "low": "This level denotes no or low risk of flooding, with rainfall amounts remaining manageable for existing drainage systems.",
+    "medium": "This level denotes heavy precipitation. Conditions indicate rainfall is intense enough to cause initial stress on drainage and minor isolated flash flooding, posing a moderate risk.",
+    "high": "This level signifies torrential precipitation. It is characterized by very high rainfall rates over a sustained period, posing a high risk of severe flash flooding and ground saturation.",
+    "extreme": "This level indicates exceptional precipitation. It represents an extreme and catastrophic risk due to historic, record-breaking rainfall amounts leading to widespread, devastating floods."
+  },
+  "heat_stress": {
+    "low": "This level denotes no or low risk of heat-related illness, with temperatures near normal high limits.",
+    "medium": "This level denotes developing heat stress. Conditions indicate temperatures and humidity pose initial stress to vulnerable populations, creating a moderate risk of minor illness.",
+    "high": "This level signifies severe heat stress (Heatwave). It is characterized by high temperatures over sustained periods, posing a high risk of widespread heat exhaustion and potentially fatal heatstroke.",
+    "extreme": "This level indicates exceptional, dangerous heat. It represents an extreme and catastrophic risk due to prolonged, record-breaking temperatures that threaten healthy individuals and critical infrastructure."
+  },
+  "landslide": {
+    "low": "This level denotes no or low risk of movement, with slopes stable and moisture levels manageable.",
+    "medium": "This level denotes a developing landslide risk. Conditions indicate soil saturation or minor earth movement is present, resulting in initial stress on unstable slopes and a moderate risk of small slides.",
+    "high": "This level signifies an acute landslide risk. It is characterized by severely saturated and highly unstable slopes, posing a high risk of major, deep-seated landslides that threaten infrastructure.",
+    "extreme": "This level indicates an exceptional landslide risk. It represents an extreme and catastrophic risk due to massive, historic slope failure events threatening entire communities and vital lifelines."
+  },
+  "urban_flood": {
+    "low": "This level denotes no or low risk of urban flooding, with drainage systems fully capable of handling current rainfall.",
+    "medium": "This level denotes a developing urban flood risk. Conditions indicate drainage systems are stressed, with initial stress evident from water pooling on roads, posing a moderate risk of traffic disruption.",
+    "high": "This level signifies severe urban flooding. It is characterized by overwhelmed drainage, leading to significant street flooding, and a high risk of property damage and accessibility issues.",
+    "extreme": "This level indicates exceptional, widespread urban flooding. It represents an extreme and catastrophic risk due to systemic drainage failure, causing deep and prolonged water logging across entire city districts."
+  }
+}
